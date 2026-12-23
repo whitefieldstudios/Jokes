@@ -139,7 +139,6 @@ const vector<Joke> jokes = {
     {"pun", "The future, the present, and the past walked into a bar.", "Things got a little tense."},
     {"pun", "I wasn't originally going to get a brain transplant.", "But then I changed my mind."},
     {"pun", "What do you call a bee from America?", "A USB."},
-    {"pun", "Why did the scarecrow win an award?", "Because he was outstanding in his field."},
     {"pun", "What do you call a sleeping bull?", "A bulldozer."},
     {"pun", "I used to be a shoe salesman.", "But I couldn't fit in."},
     {"pun", "I'm glad I know sign language.", "It's pretty handy."},
