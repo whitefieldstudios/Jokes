@@ -138,6 +138,7 @@ const vector<Joke> jokes = {
     {"pun", "I'd tell you a chemistry joke but I know I wouldn't get a reaction.", "Na."},
     {"pun", "The future, the present, and the past walked into a bar.", "Things got a little tense."},
     {"pun", "I wasn't originally going to get a brain transplant.", "But then I changed my mind."},
+    {"pun", "What do you call a bee from America?", "A USB."},
     {"pun", "Why did the scarecrow win an award?", "Because he was outstanding in his field."},
     {"pun", "What do you call a sleeping bull?", "A bulldozer."},
     {"pun", "I used to be a shoe salesman.", "But I couldn't fit in."},
@@ -295,7 +296,7 @@ const vector<Joke> jokes = {
     {"dad", "People say I'm getting fat. But in my defense,", "I've had a lot on my plate recently."},
     {"dad", "I was shocked when I found out my toaster wasn't waterproof.", ""},
     {"dad", "I accidentally handed my wife a glue stick instead of a chapstick.", "She still isn't talking to me."},
-    {"dad", "I used to be addicted to soap.", "But I'm clean now."},
+    {"dad", "I was very surprised when my wife traumatically ripped the blankets off me last night...", "I will recover."},
     {"dad", "I would tell you a joke about time travel.", "But you didn't like it."},
     {"dad", "I know a lot of jokes about unemployed people.", "But none of them work."},
     {"dad", "I used to be a banker.", "But I lost interest."},
@@ -746,5 +747,8 @@ const vector<Joke> jokes = {
     {"dad", "Rumor has is it that orthodontists everywhere are planning to go on strike...", "Brace yourselves."},
     {"Bible", "What did Daniel tell his real estate agent?", "I prefer a place without a den."},
     {"Bible", "Did you know that Arkansas is the only state mentioned in the Bible?", "Noah looked out the ark and saw..."},
-    {"dad", "There's a trend on social media where you hide a breath mint under your tie clip for quick use.", "It's called the tick tock tie tack tic tac tactic!"}
+    {"dad", "There's a trend on social media where you hide a breath mint under your tie clip for quick use.", "It's called the tick tock tie tack tic tac tactic!"},
+    {"dad", "Just spent $300 on a limousine and discovered that the fee does not include a driver.", "Can't believe I've spent all that money and have nothing to chauffeur it."},
+    {"work", "Maybe your net worth can never move billions in a single day,", "but you can probably buy yourself a Fonz jacket."},
+    {"work", "I wonder what kind of doctor Dr. Pepper was.", "Maybe a fizzician."}
 };
